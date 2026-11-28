@@ -106,7 +106,7 @@ Both assets are optimized WebP files with meaningful alt text and lazy loading. 
 
 1. [State of Log Management 2026](https://www.dynatrace.com/resources/state-of-log-management-2026-18096921/) — Industry research · Research strategy, narrative & GTM
 2. [OpenTelemetry: A Guide to Open Observability](https://www.dynatrace.com/resources/ebooks/opentelemetry/) — Ebook · Open standards and observability
-3. [What is APM?](https://www.dynatrace.com/news/blog/what-is-apm/) — Cloud-native application performance
+3. [AWS serverless services: Exploring your options](https://www.dynatrace.com/news/blog/aws-serverless-services/) — Serverless architecture and AWS services
 4. [What is OpenTelemetry?](https://www.dynatrace.com/news/blog/what-is-opentelemetry/) — Open standards and telemetry
 
 **Research attribution:** Jay played a significant role throughout the State of Log Management initiative, helping shape the research, findings, narrative, and go-to-market strategy. He did not personally write the report; do not imply sole authorship. Keep this context in the documentation rather than adding a long description to the website.
