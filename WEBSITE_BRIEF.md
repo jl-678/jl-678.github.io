@@ -42,19 +42,7 @@ Single-page website, in this order:
 2. **What I Bring:** Four leadership pillars, preferably a compact 2×2 grid.
 3. **Selected Career Impact:** Four brief examples organized by impact, not a chronological resume.
 4. **Selected Work & Speaking:** Two compact boxes, Articles & Publications and Presentations, each containing four curated entries with public links and short descriptors; no dates.
-5. **Contact / footer:** Simple, professional contact options leading to `contact.html`.
-
-**Contact page (November 30, 2026):** All homepage contact links open a separate
-"Contact me" page with a visible, copyable `mailto:jay@jlivens.com` link and a
-contact form (name, email, subject, message). All contact email goes to
-**jay@jlivens.com**, kept separate for professional/job-related correspondence.
-The form uses FormSubmit's AJAX endpoint with a honeypot, a sending state, and a
-"Message sent" popup and inline confirmation only after an affirmative provider
-response. Errors preserve the message for retrying. The no-JavaScript fallback
-uses a native POST, the provider's spam check, and `thanks.html`.
-FormSubmit requires one-time email activation; see README.md for
-setup and verification. Preserve the existing GitHub Pages hosting. No SMTP
-credentials or secret configuration files belong in this static site.
+5. **Contact / footer:** Simple, professional contact options.
 
 No separate VP and Senior Director resume download links are required on the public site. A minimal career timeline may be considered later only if it adds value.
 
