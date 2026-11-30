@@ -28,6 +28,13 @@ textarea{resize:vertical;min-height:170px}
 .button{display:inline-block;border:0;background:var(--ink);color:white;padding:12px 18px;border-radius:5px;font:inherit;font-weight:700;cursor:pointer}
 .button:hover{color:white;background:#29445e;text-decoration:none}
 .form-note{margin:16px 0 0}
+.button:disabled{opacity:.65;cursor:wait}
+.form-status:empty{display:none}
+.form-status{margin:18px 0 0;padding:12px;border:1px solid var(--line);border-radius:5px;overflow-wrap:anywhere}
+.form-status[data-state="success"]{color:#215b3e;background:#edf7f1;border-color:#9bc5ad}
+.form-status[data-state="error"]{color:#872d26;background:#fff2f0;border-color:#dda59e}
+dialog{max-width:min(440px,calc(100% - 40px));border:1px solid var(--line);border-radius:7px;padding:28px;color:var(--ink);box-shadow:0 12px 48px #17283b33}
+dialog::backdrop{background:#17283b80}
 .confirmation{max-width:680px;min-height:65vh}
 footer{border-top:1px solid var(--line);padding:18px 0;font-size:.875rem;color:var(--muted)}
 .footer-row{display:flex;justify-content:space-between;gap:20px}

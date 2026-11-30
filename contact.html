@@ -40,11 +40,18 @@
         <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" maxlength="200" required></div>
         <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="7" maxlength="10000" required></textarea></div>
         <button class="button" type="submit">Send message</button>
-        <p class="small form-note">Your message will be processed by <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">FormSubmit</a> and emailed to me. You may be asked to complete a spam check.</p>
+        <p id="form-status" class="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        <p class="small form-note">Your message will be processed by <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">FormSubmit</a> and emailed to me.</p>
       </form>
     </div>
   </main>
+  <dialog id="message-confirmation" aria-labelledby="confirmation-heading" aria-describedby="confirmation-description">
+    <h2 id="confirmation-heading">Message sent</h2>
+    <p id="confirmation-description">Thanks for reaching out. Your message was accepted for delivery.</p>
+    <form method="dialog"><button class="button" type="submit">Close</button></form>
+  </dialog>
   <footer><div class="wrap footer-row"><span>© <span id="year">2026</span> Jay Livens</span><span>Boston, Massachusetts · <a href="https://www.linkedin.com/in/jaylivens/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span></div></footer>
   <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="assets/contact.js" defer></script>
 </body>
 </html>

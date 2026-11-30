@@ -48,8 +48,11 @@ Single-page website, in this order:
 "Contact me" page with a visible, copyable `mailto:jay@jlivens.com` link and a
 contact form (name, email, subject, message). All contact email goes to
 **jay@jlivens.com**, kept separate for professional/job-related correspondence.
-The form uses FormSubmit with default reCAPTCHA and a honeypot, followed by
-`thanks.html`. FormSubmit requires one-time email activation; see README.md for
+The form uses FormSubmit's AJAX endpoint with a honeypot, a sending state, and a
+"Message sent" popup and inline confirmation only after an affirmative provider
+response. Errors preserve the message for retrying. The no-JavaScript fallback
+uses a native POST, the provider's spam check, and `thanks.html`.
+FormSubmit requires one-time email activation; see README.md for
 setup and verification. Preserve the existing GitHub Pages hosting. No SMTP
 credentials or secret configuration files belong in this static site.
 

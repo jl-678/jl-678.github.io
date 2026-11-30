@@ -16,14 +16,23 @@ secret config file, or server-side code are needed.
    and click its confirmation link.
 4. Submit another test message and verify that it arrives with the sender's
    name, email, subject, and message. Reply-To uses the visitor's email address.
-5. Verify that a successful submission returns to `https://jlivens.com/thanks.html`.
+5. Verify that the button shows "Sending…", followed by a "Message sent" popup
+   and inline confirmation after FormSubmit accepts the request.
 
-The form uses native browser validation, FormSubmit's default reCAPTCHA, and a
-hidden honeypot field. The email address remains visible and copyable for
+The form uses native browser validation and a hidden honeypot field. JavaScript
+posts to FormSubmit's AJAX endpoint and checks both the HTTP status and its
+`success` field (which may be a boolean or string). A failure, activation error,
+or 20-second timeout displays an error and preserves the message. The button is
+disabled while sending to prevent duplicate clicks. Acceptance by FormSubmit
+does not independently confirm delivery to the inbox.
+
+Without JavaScript, the native POST form still works with FormSubmit's default
+spam check and redirects to `https://jlivens.com/thanks.html` after submission.
+The email address remains visible and copyable for
 visitors who cannot open `mailto:` links or use the form service. Submissions
 are handled by a third party, disclosed next to the submit button.
 
-If the site's domain changes, update the form's absolute `_next` URL in
+If the site's domain changes, update the fallback form's absolute `_next` URL in
 `contact.html`. Delivery depends on FormSubmit and requires activation; local
 HTML checks alone cannot verify inbox delivery. Preview over HTTP rather than
 opening the HTML as a `file://` URL, for example with `python3 -m http.server`.
