@@ -41,8 +41,9 @@ Single-page website, in this order:
 1. **Hero:** Name, concise executive descriptor, short introduction, discreet LinkedIn/contact links.
 2. **What I Bring:** Four leadership pillars, preferably a compact 2×2 grid.
 3. **Selected Career Impact:** Four brief examples organized by impact, not a chronological resume.
-4. **Selected Work & Speaking:** Two compact boxes, Articles & Publications and Presentations, each containing four curated entries with public links and short descriptors; no dates.
-5. **Contact / footer:** Simple, professional contact options.
+4. **Leadership Perspectives:** Four approved LinkedIn recommendation excerpts in a responsive grid, following career impact and preceding the portfolio.
+5. **Selected Work & Speaking:** Two compact boxes, Articles & Publications and Presentations, each containing four curated entries with public links and short descriptors; no dates.
+6. **Contact / footer:** Simple, professional contact options.
 
 No separate VP and Senior Director resume download links are required on the public site. A minimal career timeline may be considered later only if it adds value.
 
@@ -88,6 +89,12 @@ Use layered specificity:
 - **Impact and portfolio:** Specific proof points such as logs, metrics, traces, OpenTelemetry, telemetry pipelines, AI-powered observability, AI application monitoring, cloud platforms, and relevant partnerships.
 
 The website should communicate both strategic leadership and genuine technical fluency without reading like a product datasheet.
+
+### Leadership Perspectives
+
+Use the approved quotations and attribution in `data/recommendations.json`, in ascending `order`. Regenerate the marked static section in `index.html` using `python3 scripts/build_recommendations.py`; see `README.md` for maintenance instructions. Preserve quotation wording exactly. Optional LinkedIn profile links may be added when supplied; do not invent them.
+
+Use two columns above 700px and one column at narrower widths, matching the existing grid. Cards have subtle borders, small decorative quotation icons, and bottom-aligned attribution within each row. Link to the full LinkedIn recommendations below the grid with the site's existing external-link arrow. Keep the existing four navigation links to avoid clutter. No carousel, animations, headshots, dates, dependencies, or client-side recommendation rendering. The site currently supports a light theme only.
 
 ## 7. Selected Work & Speaking Portfolio
 

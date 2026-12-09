@@ -1,0 +1,639 @@
+[
+  {
+    "width": 1440,
+    "overflow": false,
+    "columns": "491px 491px",
+    "cards": [
+      {
+        "rect": {
+          "x": 222,
+          "y": 1508.65625,
+          "width": 491,
+          "height": 276.8125,
+          "bottom": 1785.46875
+        },
+        "attribution": {
+          "x": 245,
+          "y": 1695.84375,
+          "width": 445,
+          "height": 66.625,
+          "bottom": 1762.46875
+        },
+        "name": "Florian Ortner",
+        "quote": "Jay brings a lot of experience in connecting product, customer needs and sales enablement, and I always appreciated his friendly, open and positive way of working."
+      },
+      {
+        "rect": {
+          "x": 727,
+          "y": 1508.65625,
+          "width": 491,
+          "height": 276.8125,
+          "bottom": 1785.46875
+        },
+        "attribution": {
+          "x": 750,
+          "y": 1695.84375,
+          "width": 445,
+          "height": 66.625,
+          "bottom": 1762.46875
+        },
+        "name": "Christian Schwendemann",
+        "quote": "Jay combines deep technical expertise with strong product\u2011marketing skills and seasoned business acumen. He quickly grasps complex technical concepts and translates them into clear customer value."
+      },
+      {
+        "rect": {
+          "x": 222,
+          "y": 1799.46875,
+          "width": 491,
+          "height": 248.765625,
+          "bottom": 2048.234375
+        },
+        "attribution": {
+          "x": 245,
+          "y": 1958.609375,
+          "width": 445,
+          "height": 66.625,
+          "bottom": 2025.234375
+        },
+        "name": "Shahar Fogel",
+        "quote": "I always appreciated Jay's technical curiosity, customer-centric thinking and ability to bridge the gap between engineering and marketing."
+      },
+      {
+        "rect": {
+          "x": 727,
+          "y": 1799.46875,
+          "width": 491,
+          "height": 248.765625,
+          "bottom": 2048.234375
+        },
+        "attribution": {
+          "x": 750,
+          "y": 1958.609375,
+          "width": 445,
+          "height": 66.625,
+          "bottom": 2025.234375
+        },
+        "name": "Rohan Shah",
+        "quote": "His contributions were instrumental in aligning our teams and equipping the field to better position and drive adoption of our solutions."
+      }
+    ],
+    "sections": [
+      "expertise",
+      "impact",
+      "leadership-perspectives",
+      "portfolio"
+    ],
+    "link": {
+      "href": "https://www.linkedin.com/in/jaylivens/details/recommendations/",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    "images": true
+  },
+  {
+    "width": 900,
+    "overflow": false,
+    "columns": "411px 411px",
+    "cards": [
+      {
+        "rect": {
+          "x": 32,
+          "y": 1618.390625,
+          "width": 411,
+          "height": 304.859375,
+          "bottom": 1923.25
+        },
+        "attribution": {
+          "x": 55,
+          "y": 1833.625,
+          "width": 365,
+          "height": 66.625,
+          "bottom": 1900.25
+        },
+        "name": "Florian Ortner",
+        "quote": "Jay brings a lot of experience in connecting product, customer needs and sales enablement, and I always appreciated his friendly, open and positive way of working."
+      },
+      {
+        "rect": {
+          "x": 457,
+          "y": 1618.390625,
+          "width": 411,
+          "height": 304.859375,
+          "bottom": 1923.25
+        },
+        "attribution": {
+          "x": 480,
+          "y": 1833.625,
+          "width": 365,
+          "height": 66.625,
+          "bottom": 1900.25
+        },
+        "name": "Christian Schwendemann",
+        "quote": "Jay combines deep technical expertise with strong product\u2011marketing skills and seasoned business acumen. He quickly grasps complex technical concepts and translates them into clear customer value."
+      },
+      {
+        "rect": {
+          "x": 32,
+          "y": 1937.25,
+          "width": 411,
+          "height": 248.765625,
+          "bottom": 2186.015625
+        },
+        "attribution": {
+          "x": 55,
+          "y": 2096.390625,
+          "width": 365,
+          "height": 66.625,
+          "bottom": 2163.015625
+        },
+        "name": "Shahar Fogel",
+        "quote": "I always appreciated Jay's technical curiosity, customer-centric thinking and ability to bridge the gap between engineering and marketing."
+      },
+      {
+        "rect": {
+          "x": 457,
+          "y": 1937.25,
+          "width": 411,
+          "height": 248.765625,
+          "bottom": 2186.015625
+        },
+        "attribution": {
+          "x": 480,
+          "y": 2096.390625,
+          "width": 365,
+          "height": 66.625,
+          "bottom": 2163.015625
+        },
+        "name": "Rohan Shah",
+        "quote": "His contributions were instrumental in aligning our teams and equipping the field to better position and drive adoption of our solutions."
+      }
+    ],
+    "sections": [
+      "expertise",
+      "impact",
+      "leadership-perspectives",
+      "portfolio"
+    ],
+    "link": {
+      "href": "https://www.linkedin.com/in/jaylivens/details/recommendations/",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    "images": true
+  },
+  {
+    "width": 768,
+    "overflow": false,
+    "columns": "345px 345px",
+    "cards": [
+      {
+        "rect": {
+          "x": 32,
+          "y": 1731.296875,
+          "width": 345,
+          "height": 332.90625,
+          "bottom": 2064.203125
+        },
+        "attribution": {
+          "x": 55,
+          "y": 1974.578125,
+          "width": 299,
+          "height": 66.625,
+          "bottom": 2041.203125
+        },
+        "name": "Florian Ortner",
+        "quote": "Jay brings a lot of experience in connecting product, customer needs and sales enablement, and I always appreciated his friendly, open and positive way of working."
+      },
+      {
+        "rect": {
+          "x": 391,
+          "y": 1731.296875,
+          "width": 345,
+          "height": 332.90625,
+          "bottom": 2064.203125
+        },
+        "attribution": {
+          "x": 414,
+          "y": 1974.578125,
+          "width": 299,
+          "height": 66.625,
+          "bottom": 2041.203125
+        },
+        "name": "Christian Schwendemann",
+        "quote": "Jay combines deep technical expertise with strong product\u2011marketing skills and seasoned business acumen. He quickly grasps complex technical concepts and translates them into clear customer value."
+      },
+      {
+        "rect": {
+          "x": 32,
+          "y": 2078.203125,
+          "width": 345,
+          "height": 276.8125,
+          "bottom": 2355.015625
+        },
+        "attribution": {
+          "x": 55,
+          "y": 2265.390625,
+          "width": 299,
+          "height": 66.625,
+          "bottom": 2332.015625
+        },
+        "name": "Shahar Fogel",
+        "quote": "I always appreciated Jay's technical curiosity, customer-centric thinking and ability to bridge the gap between engineering and marketing."
+      },
+      {
+        "rect": {
+          "x": 391,
+          "y": 2078.203125,
+          "width": 345,
+          "height": 276.8125,
+          "bottom": 2355.015625
+        },
+        "attribution": {
+          "x": 414,
+          "y": 2265.390625,
+          "width": 299,
+          "height": 66.625,
+          "bottom": 2332.015625
+        },
+        "name": "Rohan Shah",
+        "quote": "His contributions were instrumental in aligning our teams and equipping the field to better position and drive adoption of our solutions."
+      }
+    ],
+    "sections": [
+      "expertise",
+      "impact",
+      "leadership-perspectives",
+      "portfolio"
+    ],
+    "link": {
+      "href": "https://www.linkedin.com/in/jaylivens/details/recommendations/",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    "images": true
+  },
+  {
+    "width": 701,
+    "overflow": false,
+    "columns": "311.5px 311.5px",
+    "cards": [
+      {
+        "rect": {
+          "x": 32,
+          "y": 1868.125,
+          "width": 311.5,
+          "height": 360.953125,
+          "bottom": 2229.078125
+        },
+        "attribution": {
+          "x": 55,
+          "y": 2139.453125,
+          "width": 265.5,
+          "height": 66.625,
+          "bottom": 2206.078125
+        },
+        "name": "Florian Ortner",
+        "quote": "Jay brings a lot of experience in connecting product, customer needs and sales enablement, and I always appreciated his friendly, open and positive way of working."
+      },
+      {
+        "rect": {
+          "x": 357.5,
+          "y": 1868.125,
+          "width": 311.5,
+          "height": 360.953125,
+          "bottom": 2229.078125
+        },
+        "attribution": {
+          "x": 380.5,
+          "y": 2139.453125,
+          "width": 265.5,
+          "height": 66.625,
+          "bottom": 2206.078125
+        },
+        "name": "Christian Schwendemann",
+        "quote": "Jay combines deep technical expertise with strong product\u2011marketing skills and seasoned business acumen. He quickly grasps complex technical concepts and translates them into clear customer value."
+      },
+      {
+        "rect": {
+          "x": 32,
+          "y": 2243.078125,
+          "width": 311.5,
+          "height": 304.859375,
+          "bottom": 2547.9375
+        },
+        "attribution": {
+          "x": 55,
+          "y": 2458.3125,
+          "width": 265.5,
+          "height": 66.625,
+          "bottom": 2524.9375
+        },
+        "name": "Shahar Fogel",
+        "quote": "I always appreciated Jay's technical curiosity, customer-centric thinking and ability to bridge the gap between engineering and marketing."
+      },
+      {
+        "rect": {
+          "x": 357.5,
+          "y": 2243.078125,
+          "width": 311.5,
+          "height": 304.859375,
+          "bottom": 2547.9375
+        },
+        "attribution": {
+          "x": 380.5,
+          "y": 2458.3125,
+          "width": 265.5,
+          "height": 66.625,
+          "bottom": 2524.9375
+        },
+        "name": "Rohan Shah",
+        "quote": "His contributions were instrumental in aligning our teams and equipping the field to better position and drive adoption of our solutions."
+      }
+    ],
+    "sections": [
+      "expertise",
+      "impact",
+      "leadership-perspectives",
+      "portfolio"
+    ],
+    "link": {
+      "href": "https://www.linkedin.com/in/jaylivens/details/recommendations/",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    "images": true
+  },
+  {
+    "width": 700,
+    "overflow": false,
+    "columns": "660px",
+    "cards": [
+      {
+        "rect": {
+          "x": 20,
+          "y": 2088.140625,
+          "width": 660,
+          "height": 248.765625,
+          "bottom": 2336.90625
+        },
+        "attribution": {
+          "x": 43,
+          "y": 2247.28125,
+          "width": 614,
+          "height": 66.625,
+          "bottom": 2313.90625
+        },
+        "name": "Florian Ortner",
+        "quote": "Jay brings a lot of experience in connecting product, customer needs and sales enablement, and I always appreciated his friendly, open and positive way of working."
+      },
+      {
+        "rect": {
+          "x": 20,
+          "y": 2350.90625,
+          "width": 660,
+          "height": 248.765625,
+          "bottom": 2599.671875
+        },
+        "attribution": {
+          "x": 43,
+          "y": 2510.046875,
+          "width": 614,
+          "height": 66.625,
+          "bottom": 2576.671875
+        },
+        "name": "Christian Schwendemann",
+        "quote": "Jay combines deep technical expertise with strong product\u2011marketing skills and seasoned business acumen. He quickly grasps complex technical concepts and translates them into clear customer value."
+      },
+      {
+        "rect": {
+          "x": 20,
+          "y": 2613.671875,
+          "width": 660,
+          "height": 220.71875,
+          "bottom": 2834.390625
+        },
+        "attribution": {
+          "x": 43,
+          "y": 2744.765625,
+          "width": 614,
+          "height": 66.625,
+          "bottom": 2811.390625
+        },
+        "name": "Shahar Fogel",
+        "quote": "I always appreciated Jay's technical curiosity, customer-centric thinking and ability to bridge the gap between engineering and marketing."
+      },
+      {
+        "rect": {
+          "x": 20,
+          "y": 2848.390625,
+          "width": 660,
+          "height": 220.71875,
+          "bottom": 3069.109375
+        },
+        "attribution": {
+          "x": 43,
+          "y": 2979.484375,
+          "width": 614,
+          "height": 66.625,
+          "bottom": 3046.109375
+        },
+        "name": "Rohan Shah",
+        "quote": "His contributions were instrumental in aligning our teams and equipping the field to better position and drive adoption of our solutions."
+      }
+    ],
+    "sections": [
+      "expertise",
+      "impact",
+      "leadership-perspectives",
+      "portfolio"
+    ],
+    "link": {
+      "href": "https://www.linkedin.com/in/jaylivens/details/recommendations/",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    "images": true
+  },
+  {
+    "width": 390,
+    "overflow": false,
+    "columns": "350px",
+    "cards": [
+      {
+        "rect": {
+          "x": 20,
+          "y": 2716.953125,
+          "width": 350,
+          "height": 304.859375,
+          "bottom": 3021.8125
+        },
+        "attribution": {
+          "x": 43,
+          "y": 2932.1875,
+          "width": 304,
+          "height": 66.625,
+          "bottom": 2998.8125
+        },
+        "name": "Florian Ortner",
+        "quote": "Jay brings a lot of experience in connecting product, customer needs and sales enablement, and I always appreciated his friendly, open and positive way of working."
+      },
+      {
+        "rect": {
+          "x": 20,
+          "y": 3035.8125,
+          "width": 350,
+          "height": 332.90625,
+          "bottom": 3368.71875
+        },
+        "attribution": {
+          "x": 43,
+          "y": 3279.09375,
+          "width": 304,
+          "height": 66.625,
+          "bottom": 3345.71875
+        },
+        "name": "Christian Schwendemann",
+        "quote": "Jay combines deep technical expertise with strong product\u2011marketing skills and seasoned business acumen. He quickly grasps complex technical concepts and translates them into clear customer value."
+      },
+      {
+        "rect": {
+          "x": 20,
+          "y": 3382.71875,
+          "width": 350,
+          "height": 276.8125,
+          "bottom": 3659.53125
+        },
+        "attribution": {
+          "x": 43,
+          "y": 3569.90625,
+          "width": 304,
+          "height": 66.625,
+          "bottom": 3636.53125
+        },
+        "name": "Shahar Fogel",
+        "quote": "I always appreciated Jay's technical curiosity, customer-centric thinking and ability to bridge the gap between engineering and marketing."
+      },
+      {
+        "rect": {
+          "x": 20,
+          "y": 3673.53125,
+          "width": 350,
+          "height": 276.8125,
+          "bottom": 3950.34375
+        },
+        "attribution": {
+          "x": 43,
+          "y": 3860.71875,
+          "width": 304,
+          "height": 66.625,
+          "bottom": 3927.34375
+        },
+        "name": "Rohan Shah",
+        "quote": "His contributions were instrumental in aligning our teams and equipping the field to better position and drive adoption of our solutions."
+      }
+    ],
+    "sections": [
+      "expertise",
+      "impact",
+      "leadership-perspectives",
+      "portfolio"
+    ],
+    "link": {
+      "href": "https://www.linkedin.com/in/jaylivens/details/recommendations/",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    "images": true
+  },
+  {
+    "width": 320,
+    "overflow": false,
+    "columns": "280px",
+    "cards": [
+      {
+        "rect": {
+          "x": 20,
+          "y": 3320.78125,
+          "width": 280,
+          "height": 332.90625,
+          "bottom": 3653.6875
+        },
+        "attribution": {
+          "x": 43,
+          "y": 3564.0625,
+          "width": 234,
+          "height": 66.625,
+          "bottom": 3630.6875
+        },
+        "name": "Florian Ortner",
+        "quote": "Jay brings a lot of experience in connecting product, customer needs and sales enablement, and I always appreciated his friendly, open and positive way of working."
+      },
+      {
+        "rect": {
+          "x": 20,
+          "y": 3667.6875,
+          "width": 280,
+          "height": 410.6875,
+          "bottom": 4078.375
+        },
+        "attribution": {
+          "x": 43,
+          "y": 3967.0625,
+          "width": 234,
+          "height": 88.3125,
+          "bottom": 4055.375
+        },
+        "name": "Christian Schwendemann",
+        "quote": "Jay combines deep technical expertise with strong product\u2011marketing skills and seasoned business acumen. He quickly grasps complex technical concepts and translates them into clear customer value."
+      },
+      {
+        "rect": {
+          "x": 20,
+          "y": 4092.375,
+          "width": 280,
+          "height": 304.859375,
+          "bottom": 4397.234375
+        },
+        "attribution": {
+          "x": 43,
+          "y": 4307.609375,
+          "width": 234,
+          "height": 66.625,
+          "bottom": 4374.234375
+        },
+        "name": "Shahar Fogel",
+        "quote": "I always appreciated Jay's technical curiosity, customer-centric thinking and ability to bridge the gap between engineering and marketing."
+      },
+      {
+        "rect": {
+          "x": 20,
+          "y": 4411.234375,
+          "width": 280,
+          "height": 304.859375,
+          "bottom": 4716.09375
+        },
+        "attribution": {
+          "x": 43,
+          "y": 4626.46875,
+          "width": 234,
+          "height": 66.625,
+          "bottom": 4693.09375
+        },
+        "name": "Rohan Shah",
+        "quote": "His contributions were instrumental in aligning our teams and equipping the field to better position and drive adoption of our solutions."
+      }
+    ],
+    "sections": [
+      "expertise",
+      "impact",
+      "leadership-perspectives",
+      "portfolio"
+    ],
+    "link": {
+      "href": "https://www.linkedin.com/in/jaylivens/details/recommendations/",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    "images": true
+  }
+]

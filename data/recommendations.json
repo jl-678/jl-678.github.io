@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Florian Ortner",
+    "title": "SVP Product, Observability",
+    "company": "Dynatrace",
+    "quotation": "Jay brings a lot of experience in connecting product, customer needs and sales enablement, and I always appreciated his friendly, open and positive way of working.",
+    "linkedin_url": null,
+    "order": 1
+  },
+  {
+    "name": "Christian Schwendemann",
+    "title": "Principal Product Manager, Observability",
+    "company": "Dynatrace",
+    "quotation": "Jay combines deep technical expertise with strong product‑marketing skills and seasoned business acumen. He quickly grasps complex technical concepts and translates them into clear customer value.",
+    "linkedin_url": null,
+    "order": 2
+  },
+  {
+    "name": "Shahar Fogel",
+    "title": "Observability for Developers",
+    "company": "Dynatrace",
+    "quotation": "I always appreciated Jay's technical curiosity, customer-centric thinking and ability to bridge the gap between engineering and marketing.",
+    "linkedin_url": null,
+    "order": 3
+  },
+  {
+    "name": "Rohan Shah",
+    "title": "Director, Solutions Engineering",
+    "company": "Dynatrace",
+    "quotation": "His contributions were instrumental in aligning our teams and equipping the field to better position and drive adoption of our solutions.",
+    "linkedin_url": null,
+    "order": 4
+  }
+]
