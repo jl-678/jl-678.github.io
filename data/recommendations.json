@@ -1,34 +1,47 @@
 [
   {
+    "name": "Bob Wambach",
+    "title": "Former VP, Product Marketing",
+    "company": "Dynatrace",
+    "quotation": "As a member of my leadership team, Jay consistently demonstrated sound business judgment, independence and a willingness to take ownership of complex challenges. He built and developed a talented team while earning the respect of leaders across the organization.",
+    "linkedin_url": "https://www.linkedin.com/in/bobwambach/",
+    "order": 1,
+    "visible": true
+  },
+  {
     "name": "Florian Ortner",
     "title": "SVP Product, Observability",
     "company": "Dynatrace",
     "quotation": "Jay brings a lot of experience in connecting product, customer needs and sales enablement, and I always appreciated his friendly, open and positive way of working.",
-    "linkedin_url": null,
-    "order": 1
+    "linkedin_url": "https://www.linkedin.com/in/floortner/",
+    "order": 2,
+    "visible": true
   },
   {
     "name": "Christian Schwendemann",
     "title": "Principal Product Manager, Observability",
     "company": "Dynatrace",
     "quotation": "Jay combines deep technical expertise with strong product‑marketing skills and seasoned business acumen. He quickly grasps complex technical concepts and translates them into clear customer value.",
-    "linkedin_url": null,
-    "order": 2
+    "linkedin_url": "https://www.linkedin.com/in/schwendemannchristian/",
+    "order": 3,
+    "visible": true
   },
   {
     "name": "Shahar Fogel",
     "title": "Observability for Developers",
     "company": "Dynatrace",
     "quotation": "I always appreciated Jay's technical curiosity, customer-centric thinking and ability to bridge the gap between engineering and marketing.",
-    "linkedin_url": null,
-    "order": 3
+    "linkedin_url": "https://www.linkedin.com/in/shaharfogel/",
+    "order": 4,
+    "visible": false
   },
   {
     "name": "Rohan Shah",
     "title": "Director, Solutions Engineering",
     "company": "Dynatrace",
     "quotation": "His contributions were instrumental in aligning our teams and equipping the field to better position and drive adoption of our solutions.",
-    "linkedin_url": null,
-    "order": 4
+    "linkedin_url": "https://www.linkedin.com/in/rc-shah/",
+    "order": 5,
+    "visible": true
   }
 ]

@@ -9,8 +9,9 @@ Edit `data/recommendations.json`. Each entry supports:
 - `name`, `title`, `company`, `quotation`: displayed text; preserve approved quotation wording.
 - `linkedin_url`: optional HTTPS LinkedIn profile URL, or `null` for an unlinked name.
 - `order`: numeric display order, lowest first. Use distinct values for a clear order.
+- `visible`: `true` to display the recommendation, or `false` to omit it from the generated homepage while keeping it in this file. Use JSON booleans without quotes. If omitted, it defaults to `true`.
 
-Add or remove entries as needed; the grid supports any number of recommendations. Then run from the repository root:
+Add, remove, or hide entries as needed; the grid supports any number of recommendations. After changing content or visibility, run from the repository root:
 
 ```sh
 python3 scripts/build_recommendations.py

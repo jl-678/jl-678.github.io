@@ -28,8 +28,16 @@ def render_card(item):
 </figure>'''
 
 
+def visible_recommendations(items):
+    for item in items:
+        if not isinstance(item.get("visible", True), bool):
+            raise ValueError("visible must be a JSON boolean: true or false")
+    return [item for item in items if item.get("visible", True)]
+
+
 def render_section(items):
-    cards = "\n".join(render_card(item) for item in sorted(items, key=lambda item: item["order"]))
+    visible = visible_recommendations(items)
+    cards = "\n".join(render_card(item) for item in sorted(visible, key=lambda item: item["order"]))
     return f'''<section id="leadership-perspectives" aria-labelledby="perspectives-heading">
 <div class="section-head perspectives-head"><h2 id="perspectives-heading">Leadership Perspectives</h2><p class="hint">Perspectives from the product, engineering and sales leaders I've partnered with.</p></div>
 <div class="grid recommendations">
@@ -55,7 +63,7 @@ def main():
         print("Recommendation HTML matches data.")
     else:
         homepage.write_text(rendered, encoding="utf-8")
-        print(f"Rendered {len(items)} recommendations into index.html.")
+        print(f"Rendered {len(visible_recommendations(items))} visible recommendations into index.html.")
 
 
 if __name__ == "__main__":
