@@ -39,7 +39,7 @@ def render_section(items):
     visible = visible_recommendations(items)
     cards = "\n".join(render_card(item) for item in sorted(visible, key=lambda item: item["order"]))
     return f'''<section id="leadership-perspectives" aria-labelledby="perspectives-heading">
-<div class="section-head perspectives-head"><h2 id="perspectives-heading">Leadership Perspectives</h2><p class="hint">Perspectives from the product, engineering and sales leaders I've partnered with.</p></div>
+<div class="section-head perspectives-head"><h2 id="perspectives-heading">Leadership Perspectives</h2><p class="hint">Perspectives from people I’ve worked for, partnered with, and led.</p></div>
 <div class="grid recommendations">
 {cards}
 </div>
