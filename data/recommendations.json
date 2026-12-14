@@ -8,13 +8,22 @@
     "order": 1,
     "visible": true
   },
+    {
+    "name": "Kayla Bondy",
+    "title": "Lead Product Marketing",
+    "company": "Dynatrace",
+    "quotation": "Jay has a remarkable ability to provide clear strategic direction while giving his team the autonomy to succeed. He encourages independent thinking, welcomes different perspectives and creates an environment where people feel empowered to take ownership of their work.",
+    "linkedin_url": "https://www.linkedin.com/in/kaylabondy/",
+    "order": 2,
+    "visible": true
+  },
   {
     "name": "Florian Ortner",
     "title": "SVP Product, Observability",
     "company": "Dynatrace",
     "quotation": "Jay brings a lot of experience in connecting product, customer needs and sales enablement, and I always appreciated his friendly, open and positive way of working.",
     "linkedin_url": "https://www.linkedin.com/in/floortner/",
-    "order": 2,
+    "order": 3,
     "visible": true
   },
   {
@@ -23,17 +32,8 @@
     "company": "Dynatrace",
     "quotation": "Jay combines deep technical expertise with strong product‑marketing skills and seasoned business acumen. He quickly grasps complex technical concepts and translates them into clear customer value.",
     "linkedin_url": "https://www.linkedin.com/in/schwendemannchristian/",
-    "order": 3,
-    "visible": true
-  },
-  {
-    "name": "Shahar Fogel",
-    "title": "Observability for Developers",
-    "company": "Dynatrace",
-    "quotation": "Beyond our projects, I genuinely enjoyed our candid conversations about product strategy, challenges and opportunities. Jay has a unique ability to understand both the technical and business sides of a problem.",
-    "linkedin_url": "https://www.linkedin.com/in/shaharfogel/",
     "order": 4,
-    "visible": false
+    "visible": true
   },
   {
     "name": "Rohan Shah",
@@ -43,5 +43,23 @@
     "linkedin_url": "https://www.linkedin.com/in/rc-shah/",
     "order": 5,
     "visible": true
+  },
+  {
+    "name": "Marlo Studley",
+    "title": "GTM Leader",
+    "company": "Dynatrace",
+    "quotation": "HHe takes an interest in the success and professional development of those around him, and his supportive nature makes him a genuinely enjoyable colleague and an effective leader.",
+    "linkedin_url": "https://www.linkedin.com/in/marlostudley/",
+    "order": 6,
+    "visible": true
+  },
+  {
+    "name": "Shahar Fogel",
+    "title": "Observability for Developers",
+    "company": "Dynatrace",
+    "quotation": "Beyond our projects, I genuinely enjoyed our candid conversations about product strategy, challenges and opportunities. Jay has a unique ability to understand both the technical and business sides of a problem.",
+    "linkedin_url": "https://www.linkedin.com/in/shaharfogel/",
+    "order": 7,
+    "visible": false
   }
 ]
